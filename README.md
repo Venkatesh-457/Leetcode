@@ -7,6 +7,7 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/Venkatesh-457/Leetcode/tree/master/0130-surrounded-regions) |
+| [2256-minimum-average-difference](https://github.com/Venkatesh-457/Leetcode/tree/master/2256-minimum-average-difference) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -23,4 +24,8 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/Venkatesh-457/Leetcode/tree/master/0130-surrounded-regions) |
+## Prefix Sum
+|  |
+| ------- |
+| [2256-minimum-average-difference](https://github.com/Venkatesh-457/Leetcode/tree/master/2256-minimum-average-difference) |
 <!---LeetCode Topics End-->
