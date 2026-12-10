@@ -9,6 +9,7 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 | [0130-surrounded-regions](https://github.com/Venkatesh-457/Leetcode/tree/master/0130-surrounded-regions) |
 | [2256-minimum-average-difference](https://github.com/Venkatesh-457/Leetcode/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Venkatesh-457/Leetcode/tree/master/2295-replace-elements-in-an-array) |
+| [3639-minimum-time-to-activate-string](https://github.com/Venkatesh-457/Leetcode/tree/master/3639-minimum-time-to-activate-string) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -37,4 +38,8 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/Venkatesh-457/Leetcode/tree/master/2295-replace-elements-in-an-array) |
+## Binary Search
+|  |
+| ------- |
+| [3639-minimum-time-to-activate-string](https://github.com/Venkatesh-457/Leetcode/tree/master/3639-minimum-time-to-activate-string) |
 <!---LeetCode Topics End-->
