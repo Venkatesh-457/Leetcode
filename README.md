@@ -10,6 +10,7 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 | [2256-minimum-average-difference](https://github.com/Venkatesh-457/Leetcode/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Venkatesh-457/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [3639-minimum-time-to-activate-string](https://github.com/Venkatesh-457/Leetcode/tree/master/3639-minimum-time-to-activate-string) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Venkatesh-457/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -42,4 +43,16 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 |  |
 | ------- |
 | [3639-minimum-time-to-activate-string](https://github.com/Venkatesh-457/Leetcode/tree/master/3639-minimum-time-to-activate-string) |
+## Math
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Venkatesh-457/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Greedy
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Venkatesh-457/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Sorting
+|  |
+| ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Venkatesh-457/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 <!---LeetCode Topics End-->
