@@ -55,4 +55,8 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 |  |
 | ------- |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Venkatesh-457/Leetcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## String
+|  |
+| ------- |
+| [1844-replace-all-digits-with-characters](https://github.com/Venkatesh-457/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 <!---LeetCode Topics End-->
