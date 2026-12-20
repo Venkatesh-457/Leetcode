@@ -8,6 +8,7 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 | ------- |
 | [0130-surrounded-regions](https://github.com/Venkatesh-457/Leetcode/tree/master/0130-surrounded-regions) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Venkatesh-457/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/Venkatesh-457/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/Venkatesh-457/Leetcode/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/Venkatesh-457/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [3639-minimum-time-to-activate-string](https://github.com/Venkatesh-457/Leetcode/tree/master/3639-minimum-time-to-activate-string) |
@@ -65,4 +66,12 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Venkatesh-457/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+## Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Venkatesh-457/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Venkatesh-457/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
