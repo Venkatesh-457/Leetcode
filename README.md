@@ -7,6 +7,7 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 |  |
 | ------- |
 | [0130-surrounded-regions](https://github.com/Venkatesh-457/Leetcode/tree/master/0130-surrounded-regions) |
+| [0307-range-sum-query-mutable](https://github.com/Venkatesh-457/Leetcode/tree/master/0307-range-sum-query-mutable) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Venkatesh-457/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/Venkatesh-457/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/Venkatesh-457/Leetcode/tree/master/2256-minimum-average-difference) |
@@ -74,4 +75,24 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Venkatesh-457/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0307-range-sum-query-mutable](https://github.com/Venkatesh-457/Leetcode/tree/master/0307-range-sum-query-mutable) |
+## Design
+|  |
+| ------- |
+| [0307-range-sum-query-mutable](https://github.com/Venkatesh-457/Leetcode/tree/master/0307-range-sum-query-mutable) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [0307-range-sum-query-mutable](https://github.com/Venkatesh-457/Leetcode/tree/master/0307-range-sum-query-mutable) |
+## Segment Tree
+|  |
+| ------- |
+| [0307-range-sum-query-mutable](https://github.com/Venkatesh-457/Leetcode/tree/master/0307-range-sum-query-mutable) |
+## Sqrt Decomposition
+|  |
+| ------- |
+| [0307-range-sum-query-mutable](https://github.com/Venkatesh-457/Leetcode/tree/master/0307-range-sum-query-mutable) |
 <!---LeetCode Topics End-->
