@@ -107,4 +107,8 @@ My solutions to LeetCode problems using C++. Focused on Data Structures, Algorit
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Venkatesh-457/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Venkatesh-457/Leetcode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
